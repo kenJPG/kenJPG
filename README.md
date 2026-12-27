@@ -2,7 +2,7 @@
 
 I study computer science at NUS and lead a team at [NUSC TechD](https://techd.nusc.club/#our-team). We built [ticket.nusc](https://techd.nusc.club/products/ticket), which volunteers used to check in 900+ guests at our college dinner.
 
-<sub>Previously at <img src="assets/raid.svg" height="16" align="middle" alt="" />&nbsp;RSAF · <img src="assets/govtech.svg" height="16" align="middle" alt="" />&nbsp;GovTech · <img src="assets/bifrost.svg" height="16" align="middle" alt="" />&nbsp;Bifrost AI</sub>
+Previously at <sub><img src="assets/raid.svg" height="16" alt="" /></sub>&nbsp;RSAF · <sub><img src="assets/govtech.svg" height="16" alt="" /></sub>&nbsp;GovTech · <sub><img src="assets/bifrost.svg" height="16" alt="" /></sub>&nbsp;Bifrost&nbsp;AI
 
 ### Selected work
 
