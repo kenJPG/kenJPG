@@ -1,51 +1,33 @@
-<div align="center">
+<img src="assets/marina-bay.svg" width="100%" alt="Pixel art of Singapore’s Marina Bay at sunset" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Kenneth+%F0%9F%91%8B;AI+Engineer+%2F+Software+Engineer;Studying+CS+at+NUS" alt="Typing SVG" />
+## Hi, I’m Kenneth 👋
 
-[![Website](https://img.shields.io/badge/kohan.sh-111827?style=flat&logo=vercel&logoColor=white)](https://kohan.sh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/kenneth-chen-ko-han)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/qenneth)
-[![Resume](https://img.shields.io/badge/Resume-2ea44f?style=flat&logo=adobeacrobatreader&logoColor=white)](https://kohan.sh/kenneth-chen-ko-han-resume.pdf)
+I study computer science at NUS and work on speech recognition, computer vision and AI agents.
 
-</div>
+🌱 Looking for an internship · **May–Aug 2027**
 
-## 🚀 About me
+[**kohan.sh**](https://kohan.sh) · [Résumé](https://kohan.sh/kenneth-chen-ko-han-resume.pdf) · [LinkedIn](https://linkedin.com/in/kenneth-chen-ko-han) · [Hugging Face](https://huggingface.co/qenneth)
 
-- 🎓 Studying Computer Science at the **National University of Singapore**
-- 🤖 AI engineer — speech, vision, and LLM agents
-- 🌱 Looking for an internship, **May–Aug 2027**
+### Things I’ve built
 
-## 💼 Where I've been
+- **[Parakeet ATC](https://huggingface.co/qenneth/parakeet-tdt-0.6b-v3-finetuned-for-ATC)** — a speech model for air traffic control with a 5.99% word error rate on Jacktol ATC-ASR.
+- **[Resumify](https://resumify.org)** — turns spoken Singlish into résumés for 600+ users.
+- **Minecraft agent** — ask for six hay bales and it gathers wheat, crafts the bales and brings them to you.
+- **Live ATC transcription** — tested in an air traffic control room. Won the RSAF Vanguard Award.
+- **[SEA-VL](https://aclanthology.org/2025.acl-long.916/)** — a vision-language dataset for Southeast Asia. I co-authored the ACL 2025 paper.
 
-| | Role | Period |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/kenJPG/kohan.sh/main/logos/raid.png" height="28" alt="RSAF" /> | **Republic of Singapore Air Force** — AI Engineer (volunteer) | 2023–2026 |
-| <img src="https://raw.githubusercontent.com/kenJPG/kohan.sh/main/logos/resumify.png" height="28" alt="Resumify" /> | **[Resumify](https://resumify.org)** — Co-founder & AI Lead | 2023–2026 |
-| <img src="https://raw.githubusercontent.com/kenJPG/kohan.sh/main/logos/govtech.png" height="28" alt="GovTech" /> | **GovTech Singapore** — AI Engineer Intern | 2023–2024 |
-| <img src="https://raw.githubusercontent.com/kenJPG/kohan.sh/main/logos/bifrost.jpeg" height="28" alt="Bifrost AI" /> | **Bifrost AI** — AI Intern | 2024 |
-| 🎓 | **National University of Singapore** — BSc Computer Science | 2026–2029 |
-| 🎓 | **Singapore Polytechnic** — Diploma in Applied AI & Analytics | 2021–2024 |
+### Where I’ve been
 
-## 🛠️ Things I've built
+<img src="assets/raid.svg" height="44" align="left" alt="" /> **Republic of Singapore Air Force**<br>Volunteer AI Engineer · 2023–2026
 
-- **[Parakeet ATC](https://huggingface.co/qenneth/parakeet-tdt-0.6b-v3-finetuned-for-ATC)** — open speech-to-text model for air traffic control; 5.99% WER, beating Whisper large-v3 on a public test set 🏆
-- **[Resumify](https://resumify.org)** — AI resume service with 600+ users, delivered with YellowRibbon.gov.sg, HTX and the Singapore Prison Service
-- **RSAF ATC transcription** — real-time speech-to-text trialled on edge devices in an air traffic control room; won the RSAF Vanguard Award for innovation
-- **Minecraft LLM agent** — a low-cost model plans, code executes and verifies each step against the live game
-- **SEA-VL** — co-authored a vision-language dataset for Southeast Asia, ACL 2025 📄
+<img src="assets/resumify.svg" height="44" align="left" alt="" /> **Resumify**<br>Co-founder & AI Lead · 2023–2026
 
-## 🧰 Tech stack
+<img src="assets/bifrost.svg" height="44" align="left" alt="" /> **Bifrost AI**<br>AI Intern · 2024
 
-<div align="center">
+<img src="assets/govtech.svg" height="44" align="left" alt="" /> **GovTech Singapore**<br>AI Engineer Intern · 2023–2024
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,ts,nodejs,java,cpp,react,git,linux,docker&perline=11" alt="Tech stack" />
+### Education
 
-</div>
+<img src="assets/nus.svg" height="44" align="left" alt="" /> **National University of Singapore**<br>BSc Computer Science · 2026–2029
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=kenJPG&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-
-</div>
+<img src="assets/sp.svg" height="44" align="left" alt="" /> **Singapore Polytechnic**<br>Applied AI & Analytics · 2021–2024
